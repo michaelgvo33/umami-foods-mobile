@@ -1,0 +1,568 @@
+{
+  "_sobre": "Fotos do Unsplash (Licença Unsplash: uso livre; autor e página guardados aqui). 'termo' é procurado no nome do produto, sem acentos e em minúsculas (o mais longo vence). 'reserva' = fotos extras da categoria para produtos sem termo, sem repetir foto. Prioridade real: a foto do banco (produtos.imagem), quando ela não se repete.",
+  "produtos": [
+    {
+      "termo": "koshihikari",
+      "foto": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043",
+      "autor": "Kseniya Nekrasova",
+      "perfil": "https://unsplash.com/@misiks",
+      "pagina": "https://unsplash.com/photos/a-pile-of-white-rice-sitting-on-top-of-a-table-M5hX7319EBA"
+    },
+    {
+      "termo": "cateto",
+      "foto": "https://images.unsplash.com/photo-1568347355280-d33fdf77d42a",
+      "autor": "Matt L",
+      "perfil": "https://unsplash.com/@lakelandimages",
+      "pagina": "https://unsplash.com/photos/rice-grains-with-measuring-scoop-in-container-b-AYmZeowJQ"
+    },
+    {
+      "termo": "nori yaki",
+      "foto": "https://images.unsplash.com/photo-1548907368-35e5ea8cbc8a",
+      "autor": "emy",
+      "perfil": "https://unsplash.com/@emysong_",
+      "pagina": "https://unsplash.com/photos/neatly-presented-sushi-on-plate-5Gte2_TlS_A"
+    },
+    {
+      "termo": "temaki",
+      "foto": "https://images.unsplash.com/photo-1774014045707-311b04fb1bd5",
+      "autor": "Harman Tatla",
+      "perfil": "https://unsplash.com/@harmant",
+      "pagina": "https://unsplash.com/photos/seafood-dish-with-uni-roe-and-crab-on-nori-yNO-ax092u4"
+    },
+    {
+      "termo": "furikake",
+      "foto": "https://images.unsplash.com/photo-1644131447497-8723db691320",
+      "autor": "@markuswinkler",
+      "perfil": "https://unsplash.com/@markuswinkler",
+      "pagina": "https://unsplash.com/photos/uma-tigela-de-arroz-branco-com-sementes-de-gergelim-preto-ysxmxPaeiIc"
+    },
+    {
+      "termo": "gergelim",
+      "foto": "https://images.unsplash.com/photo-1778048840966-04589f37c525",
+      "autor": "Manoj Poosam",
+      "perfil": "https://unsplash.com/@manoj_poosam",
+      "pagina": "https://unsplash.com/photos/a-pile-of-small-golden-brown-seeds-JGaMJ1o6tfg"
+    },
+    {
+      "termo": "kikkoman",
+      "foto": "https://images.unsplash.com/photo-1499126167718-c87f5c1387e8",
+      "autor": "Caroline Attwood",
+      "perfil": "https://unsplash.com/@_carolineattwood",
+      "pagina": "https://unsplash.com/photos/person-dripping-black-liquid-from-small-white-ceramic-bowl-to-big-white-ceramic-bowl-uaMwBQ_wjng"
+    },
+    {
+      "termo": "shoyu light",
+      "foto": "https://images.unsplash.com/photo-1615203508881-9e7e357c0cc1",
+      "autor": "Gerard M. C.",
+      "perfil": "https://unsplash.com/@g_designer",
+      "pagina": "https://unsplash.com/photos/brown-wooden-chopsticks-with-black-round-container-hm1arTdhkiY"
+    },
+    {
+      "termo": "ramen",
+      "foto": "https://images.unsplash.com/photo-1788519036479-4745805551e2",
+      "autor": "Zoshua Colah",
+      "perfil": "https://unsplash.com/@zoshuacolah",
+      "pagina": "https://unsplash.com/photos/instant-noodle-packages-on-grocery-shelves-ZDPEItfYyP4"
+    },
+    {
+      "termo": "lamen",
+      "foto": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624",
+      "autor": "Michele Blackwell",
+      "perfil": "https://unsplash.com/@mab_studio",
+      "pagina": "https://unsplash.com/photos/round-white-bowl-with-ramen-and-egg-rAyCBQTH7ws"
+    },
+    {
+      "termo": "missoshiru",
+      "foto": "https://images.unsplash.com/photo-1635847420907-407d08eaa945",
+      "autor": "Marie G.",
+      "perfil": "https://unsplash.com/@mindandcoffee",
+      "pagina": "https://unsplash.com/photos/a-close-up-of-a-bowl-and-spoon-on-a-table-0O9_kO5uafQ"
+    },
+    {
+      "termo": "misso",
+      "foto": "https://images.unsplash.com/photo-1763470260582-894ae15f43bb",
+      "autor": "note thanun",
+      "perfil": "https://unsplash.com/@notethanun",
+      "pagina": "https://unsplash.com/photos/bowl-of-miso-soup-with-tofu-and-seaweed-HQNhc58_6mI"
+    },
+    {
+      "termo": "wasabi",
+      "foto": "https://images.unsplash.com/photo-1592180387432-d735c59eee1a",
+      "autor": "David Todd McCarty",
+      "perfil": "https://unsplash.com/@davidtoddmccarty",
+      "pagina": "https://unsplash.com/photos/green-powder-on-white-ceramic-plate-JZ0i08sobQE"
+    },
+    {
+      "termo": "matcha",
+      "foto": "https://images.unsplash.com/photo-1771405317898-26a2e16df5fb",
+      "autor": "Madeline Liu",
+      "perfil": "https://unsplash.com/@madeline_sd",
+      "pagina": "https://unsplash.com/photos/green-powder-shaped-like-a-four-leaf-clover-49Az5vCx7X0"
+    },
+    {
+      "termo": "vinagre",
+      "foto": "https://images.unsplash.com/photo-1638324396179-61035bc1e645",
+      "autor": "Addilyn Ragsdill",
+      "perfil": "https://unsplash.com/@clockwork_lemon",
+      "pagina": "https://unsplash.com/photos/a-bottle-of-liquor-sitting-on-top-of-a-counter-gBcPPo2cw2s"
+    },
+    {
+      "termo": "sake",
+      "foto": "https://images.unsplash.com/photo-1785428647596-2898ad625f9f",
+      "autor": "Lex Brogan",
+      "perfil": "https://unsplash.com/@lexbrogan",
+      "pagina": "https://unsplash.com/photos/stacked-sake-barrels-with-traditional-japanese-calligraphy-kU_ioOdJO7g"
+    },
+    {
+      "termo": "dashi",
+      "foto": "https://images.unsplash.com/photo-1625535608282-8f181a38f9e7",
+      "autor": "Ryutaro Uozumi",
+      "perfil": "https://unsplash.com/@ryutarouozumi",
+      "pagina": "https://unsplash.com/photos/soup-in-white-ceramic-bowl-bzsXHiw6O6g"
+    },
+    {
+      "termo": "yakisoba",
+      "foto": "https://images.unsplash.com/photo-1585032226651-759b368d7246",
+      "autor": "Orijit Chatterjee",
+      "perfil": "https://unsplash.com/@orijit57",
+      "pagina": "https://unsplash.com/photos/stir-fried-noodles-with-vegetables-wEBg_pYtynw"
+    },
+    {
+      "termo": "soba",
+      "foto": "https://images.unsplash.com/photo-1766634001888-5d632d62689a",
+      "autor": "Kouji Tsuru",
+      "perfil": "https://unsplash.com/@pafuxu",
+      "pagina": "https://unsplash.com/photos/soba-noodles-with-seaweed-and-a-side-of-dipping-sauce-usw1AAimrgE"
+    },
+    {
+      "termo": "udon",
+      "foto": "https://images.unsplash.com/photo-1761984336917-615bc6f7d4fa",
+      "autor": "Kouji Tsuru",
+      "perfil": "https://unsplash.com/@pafuxu",
+      "pagina": "https://unsplash.com/photos/bowl-of-udon-noodles-with-toppings-and-scallions-WLrkaBW0zGQ"
+    },
+    {
+      "termo": "somen",
+      "foto": "https://images.unsplash.com/photo-1633352615955-f0c99e8b7e5a",
+      "autor": "Jakub Dziubak",
+      "perfil": "https://unsplash.com/@jckbck",
+      "pagina": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-noodles-L7POzOAoaQY"
+    },
+    {
+      "termo": "hashi",
+      "foto": "https://images.unsplash.com/photo-1583587635709-9c11b65fc1af",
+      "autor": "Andraz Lazic",
+      "perfil": "https://unsplash.com/@andrazlazic",
+      "pagina": "https://unsplash.com/photos/brown-wooden-sticks-on-black-textile-N9ctLjHZmD8"
+    },
+    {
+      "termo": "espatula",
+      "foto": "https://images.unsplash.com/photo-1589983006655-4ef9a756ebe3",
+      "autor": "Alena Evdokimova",
+      "perfil": "https://unsplash.com/@alenka_evdokim",
+      "pagina": "https://unsplash.com/photos/brown-wooden-spatula-beside-black-handled-spatula-GPpbS54veF8"
+    },
+    {
+      "termo": "makisu",
+      "foto": "https://images.unsplash.com/photo-1562158147-f8d6fbcd76f8",
+      "autor": "Luigi Pozzoli",
+      "perfil": "https://unsplash.com/@lu_pl_ph",
+      "pagina": "https://unsplash.com/photos/person-rolling-sushi-iIS1SIO5_aY"
+    },
+    {
+      "termo": "santoku",
+      "foto": "https://images.unsplash.com/photo-1577431758723-481972426a62",
+      "autor": "Richard Iwaki",
+      "perfil": "https://unsplash.com/@roppongi",
+      "pagina": "https://unsplash.com/photos/brown-wooden-handled-knife-4oJynMdKhsk"
+    },
+    {
+      "termo": "faca",
+      "foto": "https://images.unsplash.com/photo-1574906328425-c7a4cb49bfa8",
+      "autor": "Richard Iwaki",
+      "perfil": "https://unsplash.com/@roppongi",
+      "pagina": "https://unsplash.com/photos/gray-stainless-steel-knife-RM_z7uXAes0"
+    },
+    {
+      "termo": "tigelinha",
+      "foto": "https://images.unsplash.com/photo-1544621678-f17b5b909559",
+      "autor": "Juan Encalada",
+      "perfil": "https://unsplash.com/@juanencalada",
+      "pagina": "https://unsplash.com/photos/pair-of-brown-chopsticks-on-round-ceramic-bowl-7dfAtYPFJIk"
+    },
+    {
+      "termo": "tigela",
+      "foto": "https://images.unsplash.com/photo-1622947344865-a7fcf40e88e7",
+      "autor": "Shigeru Sakuma",
+      "perfil": "https://unsplash.com/@akariya",
+      "pagina": "https://unsplash.com/photos/black-ceramic-bowl-on-white-table-N0PLBgnTPIw"
+    },
+    {
+      "termo": "prato",
+      "foto": "https://images.unsplash.com/photo-1715690998809-11c2a60558fd",
+      "autor": "Monika Borys",
+      "perfil": "https://unsplash.com/@fotoinshadows",
+      "pagina": "https://unsplash.com/photos/a-stack-of-plates-sitting-on-top-of-a-table-YXksWn0gTNA"
+    },
+    {
+      "termo": "bandeja",
+      "foto": "https://images.unsplash.com/photo-1563612116891-9b03e4bb9318",
+      "autor": "Fadya Azhary",
+      "perfil": "https://unsplash.com/@fadsphoto23_",
+      "pagina": "https://unsplash.com/photos/sushi-on-wooden-tray-CA2NgpLIqa0"
+    },
+    {
+      "termo": "cha",
+      "foto": "https://images.unsplash.com/photo-1531970227416-f0cddeb1f748",
+      "autor": "ORIENTO",
+      "perfil": "https://unsplash.com/@oriento",
+      "pagina": "https://unsplash.com/photos/tea-set-on-wooden-table-dPUWgZLsOk8"
+    },
+    {
+      "termo": "bule",
+      "foto": "https://images.unsplash.com/photo-1532136868905-8094ef8ef5f2",
+      "autor": "ORIENTO",
+      "perfil": "https://unsplash.com/@oriento",
+      "pagina": "https://unsplash.com/photos/brown-teapot-9kk22G44kvg"
+    },
+    {
+      "termo": "xicara",
+      "foto": "https://images.unsplash.com/photo-1531969179221-3946e6b5a5e7",
+      "autor": "ORIENTO",
+      "perfil": "https://unsplash.com/@oriento",
+      "pagina": "https://unsplash.com/photos/person-pouring-hot-water-on-white-cup-gy_DN08336U"
+    },
+    {
+      "termo": "embalagem para sushi",
+      "foto": "https://images.unsplash.com/photo-1662675120057-5dcc9e20e45d",
+      "autor": "Nataliia Hordiiuk",
+      "perfil": "https://unsplash.com/@whynotnatali",
+      "pagina": "https://unsplash.com/photos/a-box-of-sushi-y9Ux1OV2ops"
+    },
+    {
+      "termo": "caixa",
+      "foto": "https://images.unsplash.com/photo-1575833947349-69324d765146",
+      "autor": "Kelly Sikkema",
+      "perfil": "https://unsplash.com/@kellysikkema",
+      "pagina": "https://unsplash.com/photos/small-brown-cardboard-box-with-handle-5R5Trsu1aIM"
+    },
+    {
+      "termo": "sacola",
+      "foto": "https://images.unsplash.com/photo-1633414654227-2b5ea828b3ef",
+      "autor": "Brando Makes Branding",
+      "perfil": "https://unsplash.com/@brandomakesbranding",
+      "pagina": "https://unsplash.com/photos/a-brown-paper-bag-sitting-on-top-of-a-marble-counter-Dk7vG3MJ3hU"
+    },
+    {
+      "termo": "pote",
+      "foto": "https://images.unsplash.com/photo-1569420077790-afb136b3bb8c",
+      "autor": "S'well",
+      "perfil": "https://unsplash.com/@swell",
+      "pagina": "https://unsplash.com/photos/four-clear-plastic-bowls-with-vegetables-CJdZ800-Fbs"
+    },
+    {
+      "termo": "marmita",
+      "foto": "https://images.unsplash.com/photo-1626253934161-08cfea22e968",
+      "autor": "Grupo Seripafer",
+      "perfil": "https://unsplash.com/@seripafer",
+      "pagina": "https://unsplash.com/photos/brown-and-white-cardboard-box-g2oHJrqcJlQ"
+    },
+    {
+      "termo": "shoyu",
+      "foto": "https://images.unsplash.com/photo-1591496534942-8ea0cb46182b",
+      "autor": "@jhc",
+      "perfil": "https://unsplash.com/@jhc",
+      "pagina": "https://unsplash.com/photos/garrafa-etiquetada-preta-e-branca-no-tecido-marrom-yRSlEKUSgEA"
+    },
+    {
+      "termo": "arroz",
+      "foto": "https://images.unsplash.com/photo-1625980319455-985e5442c5ae",
+      "autor": "Chanhee Lee",
+      "perfil": "https://unsplash.com/@chanhee_lee",
+      "pagina": "https://unsplash.com/photos/white-and-blue-ceramic-bowl-with-rice-dBO0Crt4qC8"
+    },
+    {
+      "termo": "nori",
+      "foto": "https://images.unsplash.com/photo-1696463469919-def9b2830857",
+      "autor": "@themangomonster",
+      "perfil": "https://unsplash.com/@themangomonster",
+      "pagina": "https://unsplash.com/photos/um-pedaco-de-sushi-sentado-em-cima-de-uma-tabua-de-corte-de-madeira-ZOINPNtpvGI"
+    },
+    {
+      "termo": "arroz japones",
+      "foto": "https://images.unsplash.com/photo-1686820740687-426a7b9b2043",
+      "autor": "Kseniya Nekrasova",
+      "perfil": "https://unsplash.com/@misiks",
+      "pagina": "https://unsplash.com/photos/a-pile-of-white-rice-sitting-on-top-of-a-table-M5hX7319EBA"
+    },
+    {
+      "termo": "onigiri",
+      "foto": "https://images.unsplash.com/photo-1730595807087-497ef0a16e9c",
+      "autor": "@northernpaws",
+      "perfil": "https://unsplash.com/@northernpaws",
+      "pagina": "https://unsplash.com/photos/um-prato-branco-coberto-com-sobremesas-ao-lado-de-um-copo-de-liquido-E-fn_C2CLhI"
+    },
+    {
+      "termo": "shoyu premium",
+      "foto": "https://images.unsplash.com/photo-1499126167718-c87f5c1387e8",
+      "autor": "Caroline Attwood",
+      "perfil": "https://unsplash.com/@_carolineattwood",
+      "pagina": "https://unsplash.com/photos/person-dripping-black-liquid-from-small-white-ceramic-bowl-to-big-white-ceramic-bowl-uaMwBQ_wjng"
+    },
+    {
+      "termo": "ponzu",
+      "foto": "https://images.unsplash.com/photo-1615203508881-9e7e357c0cc1",
+      "autor": "Gerard M. C.",
+      "perfil": "https://unsplash.com/@g_designer",
+      "pagina": "https://unsplash.com/photos/brown-wooden-chopsticks-with-black-round-container-hm1arTdhkiY"
+    },
+    {
+      "termo": "esteira",
+      "foto": "https://images.unsplash.com/photo-1562158147-f8d6fbcd76f8",
+      "autor": "Luigi Pozzoli",
+      "perfil": "https://unsplash.com/@lu_pl_ph",
+      "pagina": "https://unsplash.com/photos/person-rolling-sushi-iIS1SIO5_aY"
+    },
+    {
+      "termo": "molheira",
+      "foto": "https://images.unsplash.com/photo-1544621678-f17b5b909559",
+      "autor": "Juan Encalada",
+      "perfil": "https://unsplash.com/@juanencalada",
+      "pagina": "https://unsplash.com/photos/pair-of-brown-chopsticks-on-round-ceramic-bowl-7dfAtYPFJIk"
+    },
+    {
+      "termo": "tempura",
+      "foto": "https://images.unsplash.com/photo-1759823338930-7996c1787c3b",
+      "autor": "Wkndr",
+      "perfil": "https://unsplash.com/@wkndrr",
+      "pagina": "https://unsplash.com/photos/fried-shrimp-tempura-displayed-on-a-market-stall-NldomShTcuw"
+    },
+    {
+      "termo": "hashi reutilizavel",
+      "foto": "https://images.unsplash.com/photo-1615398439756-37600790e8d4",
+      "autor": "Gerard M. C.",
+      "perfil": "https://unsplash.com/@g_designer",
+      "pagina": "https://unsplash.com/photos/brown-wooden-chopsticks-on-red-and-black-ceramic-bowl-gHB7PU9PGaM"
+    },
+    {
+      "termo": "shoyu tradicional",
+      "foto": "https://images.unsplash.com/photo-1678312547334-a815c0024e98",
+      "autor": "frogses production",
+      "perfil": "https://unsplash.com/@frogses",
+      "pagina": "https://unsplash.com/photos/a-table-topped-with-a-plate-of-sushi-and-a-bottle-of-sauce-ATxGPpMa-CY"
+    },
+    {
+      "termo": "pinca",
+      "foto": "https://images.unsplash.com/photo-1507010519132-9cda55475a12",
+      "autor": "Jelleke Vanooteghem",
+      "perfil": "https://unsplash.com/@ilumire",
+      "pagina": "https://unsplash.com/photos/person-holding-tong-while-grilling-dJkHifFAA-U"
+    },
+    {
+      "termo": "panko",
+      "foto": "https://images.unsplash.com/photo-1776669236271-5cfe72d74755",
+      "autor": "@msaimakin",
+      "perfil": "https://unsplash.com/@msaimakin",
+      "pagina": "https://unsplash.com/photos/uma-textura-proxima-de-pequenos-granulos-marrom-claro-pTrQDKQzJ7U"
+    },
+    {
+      "termo": "nori para sushi",
+      "foto": "https://images.unsplash.com/photo-1548907368-35e5ea8cbc8a",
+      "autor": "emy",
+      "perfil": "https://unsplash.com/@emysong_",
+      "pagina": "https://unsplash.com/photos/neatly-presented-sushi-on-plate-5Gte2_TlS_A"
+    },
+    {
+      "termo": "embalagem para delivery",
+      "foto": "https://images.unsplash.com/photo-1616645297079-dfaf44a6f977",
+      "autor": "Ferks Guare",
+      "perfil": "https://unsplash.com/@ferksguare",
+      "pagina": "https://unsplash.com/photos/rice-and-rice-on-black-plastic-container-kiZKA2rZ8Y0"
+    },
+    {
+      "termo": "pote para comida",
+      "foto": "https://images.unsplash.com/photo-1594955332421-2033cfd867b4",
+      "autor": "Cloris Ying",
+      "perfil": "https://unsplash.com/@clorisyy",
+      "pagina": "https://unsplash.com/photos/assorted-cooked-food-on-black-plastic-container-2BN5MlnLbdU"
+    },
+    {
+      "termo": "tare",
+      "foto": "https://images.unsplash.com/photo-1711915528610-8699564923e8",
+      "autor": "@vanvid",
+      "perfil": "https://unsplash.com/@vanvid",
+      "pagina": "https://unsplash.com/photos/uma-tigela-de-liquido-preto-e-pauzinhos-em-um-tapete-VAKFW_G6Fhw"
+    },
+    {
+      "termo": "arroz para sushi",
+      "foto": "https://images.unsplash.com/photo-1705147289789-6df2593f1b1e",
+      "autor": "@keskinlerinmehmet",
+      "perfil": "https://unsplash.com/@keskinlerinmehmet",
+      "pagina": "https://unsplash.com/photos/uma-tigela-de-vidro-cheia-de-arroz-em-cima-de-uma-mesa-branca-wGDGlVxEE20"
+    }
+  ],
+  "categorias": [
+    {
+      "termo": "arroz",
+      "foto": "https://images.unsplash.com/photo-1712192644058-092c39b36b6f",
+      "autor": "Pacharamon Dorego",
+      "perfil": "https://unsplash.com/@ifoodijourney",
+      "pagina": "https://unsplash.com/photos/a-white-plate-topped-with-sushi-and-vegetables-fMGlmPxEISw",
+      "reserva": [
+        {
+          "foto": "https://images.unsplash.com/photo-1687890425844-0d44b1db24e2",
+          "autor": "Taylor Flowe",
+          "perfil": "https://unsplash.com/@taypaigey",
+          "pagina": "https://unsplash.com/photos/a-bowl-of-food-with-chopsticks-on-a-table-FBkGmB7SYtw"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1599569958048-2051d3f9a3e9",
+          "autor": "Cath Smith",
+          "perfil": "https://unsplash.com/@cathsmithphoto",
+          "pagina": "https://unsplash.com/photos/white-and-green-sushi-on-black-table-U3FD3M8mCC0"
+        }
+      ]
+    },
+    {
+      "termo": "molho",
+      "foto": "https://images.unsplash.com/photo-1631325026013-16eb55059579",
+      "autor": "Lachlan Rennie",
+      "perfil": "https://unsplash.com/@rennielachlan",
+      "pagina": "https://unsplash.com/photos/assorted-bottles-on-brown-wooden-shelf-LOHduxdd73s",
+      "reserva": [
+        {
+          "foto": "https://images.unsplash.com/photo-1558985212-92c2ff0b56e7",
+          "autor": "Youjeen Cho",
+          "perfil": "https://unsplash.com/@youjeencho",
+          "pagina": "https://unsplash.com/photos/sushi-food-with-brown-wooden-chopsticks-JorKKx5rvA0"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1763470260619-f971902b20db",
+          "autor": "note thanun",
+          "perfil": "https://unsplash.com/@notethanun",
+          "pagina": "https://unsplash.com/photos/miso-soup-with-chopsticks-and-tea-on-tray-bidzC6Ewrfc"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1789011473178-2e7c9680913b",
+          "autor": "Madeline Liu",
+          "perfil": "https://unsplash.com/@madeline_sd",
+          "pagina": "https://unsplash.com/photos/tonkatsu-meal-with-ground-sesame-seeds-Mrc9uyW2oRI"
+        }
+      ]
+    },
+    {
+      "termo": "massa",
+      "foto": "https://images.unsplash.com/photo-1666307628741-c65334fed027",
+      "autor": "Nahima Aparicio",
+      "perfil": "https://unsplash.com/@nahimaaparicio",
+      "pagina": "https://unsplash.com/photos/a-hand-holding-a-stick-over-a-bowl-of-food-6esxgklFkQs",
+      "reserva": [
+        {
+          "foto": "https://images.unsplash.com/photo-1558985212-324add95595a",
+          "autor": "Youjeen Cho",
+          "perfil": "https://unsplash.com/@youjeencho",
+          "pagina": "https://unsplash.com/photos/noodle-soup-on-black-bowl-1zlLiOT81Jw"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1762752894236-554f9cff2fdb",
+          "autor": "Kouji Tsuru",
+          "perfil": "https://unsplash.com/@pafuxu",
+          "pagina": "https://unsplash.com/photos/a-steaming-bowl-of-udon-noodles-with-beef-and-tofu-FmZFV2Ba-lk"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1764158156827-0df193e9783c",
+          "autor": "Ruben Mavarez",
+          "perfil": "https://unsplash.com/@justalifein",
+          "pagina": "https://unsplash.com/photos/bowl-of-ramen-with-egg-pork-and-green-onions-iLDoHJrdf5s"
+        }
+      ]
+    },
+    {
+      "termo": "utensil",
+      "foto": "https://images.unsplash.com/photo-1780761423774-1a5f5ea2f668",
+      "autor": "Emanuele Ricciardi",
+      "perfil": "https://unsplash.com/@manuricc2_kl",
+      "pagina": "https://unsplash.com/photos/two-sharp-japanese-knives-with-wooden-handles-0wqY9TbkvlY",
+      "reserva": [
+        {
+          "foto": "https://images.unsplash.com/photo-1544965838-54ef8406f868",
+          "autor": "wu yi",
+          "perfil": "https://unsplash.com/@takeshi2",
+          "pagina": "https://unsplash.com/photos/gray-knife-on-brown-wooden-surface-f1xj_KeZ5RM"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1730597363352-0a8fe6eb5d12",
+          "autor": "Kat",
+          "perfil": "https://unsplash.com/@northernpaws",
+          "pagina": "https://unsplash.com/photos/a-cup-filled-with-wooden-utensils-on-top-of-a-table--4dlgog2T_4"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1645205449282-f96583a48054",
+          "autor": "Nauval Hilmi",
+          "perfil": "https://unsplash.com/@nauvalhil",
+          "pagina": "https://unsplash.com/photos/a-table-topped-with-wooden-plates-and-wooden-utensils-AN5PuRY2YFg"
+        }
+      ]
+    },
+    {
+      "termo": "louca",
+      "foto": "https://images.unsplash.com/photo-1596463059283-da257325bab8",
+      "autor": "kofookoo.de",
+      "perfil": "https://unsplash.com/@kofookoo",
+      "pagina": "https://unsplash.com/photos/red-and-green-ceramic-bowls-on-brown-wooden-tray-UQE3rtWMfV4",
+      "reserva": [
+        {
+          "foto": "https://images.unsplash.com/photo-1577576223085-3eb295cd414f",
+          "autor": "khloe arledge",
+          "perfil": "https://unsplash.com/@khloephoto",
+          "pagina": "https://unsplash.com/photos/assorted-bowls-on-brown-surface-ypi0l7vP0Vw"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1530006498959-b7884e829a04",
+          "autor": "Tom Crew",
+          "perfil": "https://unsplash.com/@tomcrewceramics",
+          "pagina": "https://unsplash.com/photos/two-white-ceramic-bowls-bgIO-u4GEfI"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9",
+          "autor": "Content Pixie",
+          "perfil": "https://unsplash.com/@contentpixie",
+          "pagina": "https://unsplash.com/photos/white-and-brown-ceramic-teapot-on-wooden-tray-m-gqDRzbJLQ"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1484632105053-8662f3194e7f",
+          "autor": "Brooke Lark",
+          "perfil": "https://unsplash.com/@brookelark",
+          "pagina": "https://unsplash.com/photos/assorted-color-ceramic-plates-and-saucers-sG-PR0BNwb4"
+        }
+      ]
+    },
+    {
+      "termo": "embalage",
+      "foto": "https://images.unsplash.com/photo-1597514402413-17eac2b501c0",
+      "autor": "Anna Hill",
+      "perfil": "https://unsplash.com/@annalouisehill",
+      "pagina": "https://unsplash.com/photos/brown-cardboard-box-on-white-table-OVVsdKrjkEY",
+      "reserva": [
+        {
+          "foto": "https://images.unsplash.com/photo-1712192718148-4165e0920233",
+          "autor": "Pacharamon Dorego",
+          "perfil": "https://unsplash.com/@ifoodijourney",
+          "pagina": "https://unsplash.com/photos/a-plastic-container-filled-with-sushi-and-sauces-7NC8nCVPeJs"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1543352632-5a4b24e4d2a6",
+          "autor": "Ella Olsson",
+          "perfil": "https://unsplash.com/@ellaolsson",
+          "pagina": "https://unsplash.com/photos/meal-prep-containers-with-healthy-food-lMcRyBx4G50"
+        },
+        {
+          "foto": "https://images.unsplash.com/photo-1652862729869-2f4e80c1849d",
+          "autor": "Rick Barrett",
+          "perfil": "https://unsplash.com/@weareambitious",
+          "pagina": "https://unsplash.com/photos/a-table-topped-with-boxes-of-food-and-drinks-xmibn7mzXV0"
+        }
+      ]
+    }
+  ]
+}

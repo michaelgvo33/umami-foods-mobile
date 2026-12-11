@@ -1,56 +1,73 @@
-# Welcome to your Expo app 👋
+# Umami Foods | Versão Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo de uma loja de produtos orientais, desenvolvido como Projeto Integrador do curso de Análise e Desenvolvimento de Sistemas no SENAC. Nesta versão, construí o sistema completo: o app para celular e navegador, a API que guarda e protege os dados, e o banco de dados.
 
-## Get started
+> A versão desktop, feita em Angular, está em [umami-foods](https://github.com/michaelgvo33/umami-foods).
 
-1. Install dependencies
+![Telas do app Umami Foods](testes/capturas/v4.4/telas-vidro-claro.jpg)
 
-   ```bash
-   npm install
-   ```
+## O que o app faz
 
-2. Start the app
+**Para o cliente**
+- Cadastro, login e recuperação de senha por código
+- Catálogo com busca, categorias, promoções e página de detalhe de cada produto
+- Carrinho, checkout com Pix ou cartão e acompanhamento dos pedidos
+- Perfil com foto, endereços, favoritos e histórico
+- Tema claro e escuro
 
-   ```bash
-   npx expo start
-   ```
+**Para o administrador**
+- Painel com resumo de vendas
+- Gestão de produtos e atualização do status dos pedidos
 
-In the output, you'll find options to open the app in a
+## Tecnologias
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+| Camada | Tecnologias |
+| --- | --- |
+| App | React Native, Expo, JavaScript |
+| API | Java 17, Spring Boot, Spring Data JPA |
+| Banco | MySQL |
+| Testes | JUnit e Mockito (API), Jest (app), testes de integração, desempenho e ponta a ponta no navegador |
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Destaques técnicos
 
-## Get a fresh project
+- **Autenticação por token**: o token é aleatório, e o banco guarda só o hash SHA-256 dele, com uma sessão por aparelho.
+- **Senhas com BCrypt** e limite de tentativas no login e na recuperação de senha, contra força bruta.
+- **Controle de acesso**: cada cliente só enxerga os próprios dados, e as rotas de administração exigem o papel ADMIN.
+- **Erros padronizados**: a API responde sempre no mesmo formato e com o status HTTP correto.
+- **Testes automatizados**: 77 testes unitários no app e testes JUnit na API, além de testes de ponta a ponta em telas de 360 px a 1280 px.
 
-When you're ready, run:
+## Estrutura
+
+| Pasta | Conteúdo |
+| --- | --- |
+| `frontend/` | App Expo (celular e navegador) |
+| `backend/` | API Spring Boot (porta 8080) |
+| `database/` | Scripts SQL de estrutura, dados iniciais e consultas |
+| `docs/` | Como rodar, documentação da API, testes e histórico de versões |
+| `testes/` | Testes de integração, desempenho e navegador |
+
+## Como rodar
+
+Você precisa de Node.js, Java 17 e um MySQL.
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Copie `.env.example` para `.env` e preencha os dados do banco. Depois:
 
-### Other setup steps
+```bash
+npm start
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Esse comando liga a API e o app juntos e abre o navegador. O passo a passo completo está em [docs/COMO-RODAR.md](docs/COMO-RODAR.md), e as rotas da API em [docs/API.md](docs/API.md).
 
-## Learn more
+Para rodar os testes unitários:
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npm test
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Desenvolvido por **Michael Gouveia** · [LinkedIn](https://www.linkedin.com/in/michael-gouveiia/) · [Portfólio](https://michaelgvo33.github.io)

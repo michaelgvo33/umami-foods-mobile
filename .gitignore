@@ -1,43 +1,20 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
+# Dependências e saídas de build (recriadas com npm install / mvnw)
 node_modules/
-
-# Expo
+target/
 .expo/
 dist/
 web-build/
-expo-env.d.ts
+coverage/
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
+# Credenciais do banco: ficam só no computador, nunca no git
+.env
+.env.*
+!.env.example
 
-# Metro
-.metro-health-check*
+# Log da API dos testes de sistema (npm run api:testes)
+testes/.saida/
 
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
+# Sistema operacional e logs
 .DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-example
-
-# generated native folders
-/ios
-/android
+Thumbs.db
+*.log
